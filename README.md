@@ -44,13 +44,13 @@ The following sections are reserved for approved demonstration recordings. Each 
 
 A walkthrough of the Roblox Studio hierarchy, showing how client controllers, server services, shared systems, assets and test modules are organized and managed. The recording is intended to demonstrate project organization without exposing private source code.
 
-<!-- VIDEO 01: Paste the GitHub-uploaded video URL or an approved hosted video link here. -->
+https://github.com/user-attachments/assets/0f334d9e-65f7-4cea-9e8d-010e9d97993d
 
 ### 02 — Gunsmith interface & weapon customization
 
 Demonstrates attachment selection, weapon preview, stat updates and the integration of attachment configurations into weapon behavior. The UI and model were supplied by the client; my contribution is the underlying functionality and integration.
 
-<!-- VIDEO 02: Paste video URL here. -->
+https://github.com/user-attachments/assets/9622e317-c653-4d5a-bdc9-b66c57846744
 
 ### 03 — Settings interface & input customization
 
@@ -62,19 +62,13 @@ Demonstrates sensitivity sliders, input rebinding, aim and movement preferences,
 
 Demonstrates vertical and horizontal recoil, mouse compensation, aiming down sights, firing modes, spread behavior and recovery during practical shooting tests.
 
-<!-- VIDEO 04: Paste video URL here. -->
+https://github.com/user-attachments/assets/76b0c6da-500b-4718-9be9-9d193745bc77
 
 ### 05 — Gameplay & combat demonstration
 
-Demonstrates firing, reloading, weapon inspection, weapon switching, peeking, movement, combat feedback and the overall playable framework.
+Demonstrates firing, reloading, weapon inspection and others.
 
-<!-- VIDEO 05: Paste video URL here. -->
-
-### 06 — Procedural animations & presentation (optional)
-
-Demonstrates magazine and bolt movement, first-person arm positioning, weapon transitions, muzzle effects and Toolbox audio integration.
-
-<!-- VIDEO 06: Paste video URL here, or remove this optional section. -->
+https://github.com/user-attachments/assets/6fcf1943-2c35-4b05-ba14-c3b41801235e
 
 ## Technical highlights
 
