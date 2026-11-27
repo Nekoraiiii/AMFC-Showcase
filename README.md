@@ -13,18 +13,6 @@
 </div>
 
 ---
-## Playable Demonstration
-
-Experience AMFC directly on Roblox. Test advanced gunplay,
-recoil, weapon customization, procedural animations,
-movement mechanics and customizable settings.
-
-This demonstration showcases the scripting and systems
-developed for a paid client project. The complete source
-code is not publicly distributed.
-
-[![Play AMFC on Roblox](https://img.shields.io/badge/PLAY_AMFC-ROBLOX-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/games/116378409104220/Advanced-Modular-FPS-Combat-System)
-
 ## Overview
 
 AMFC is a modular first-person shooter combat framework developed for a paid Roblox client project. My role was scripting and systems programming, with an emphasis on responsive weapon handling, maintainable architecture, server-authoritative combat and multiplayer networking.
@@ -122,6 +110,18 @@ These are recorded results from separate development-stage runs (672 cumulative 
 ## Tools and technologies
 
 Luau · Roblox Studio · Rojo · Visual Studio Code · Git
+
+## Playable Demonstration
+
+Experience AMFC directly on Roblox. Test advanced gunplay,
+recoil, weapon customization, procedural animations,
+movement mechanics and customizable settings.
+
+This demonstration showcases the scripting and systems
+developed for a paid client project. The complete source
+code is not publicly distributed.
+
+[![Play AMFC on Roblox](https://img.shields.io/badge/PLAY_AMFC-ROBLOX-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/games/116378409104220/Advanced-Modular-FPS-Combat-System)
 
 ## Documentation
 
