@@ -1,0 +1,26 @@
+# Default deny: only intentionally public showcase material belongs here.
+/*
+!/.gitignore
+!/README.md
+!/NOTICE.md
+!/docs/
+/docs/*
+!/docs/ARCHITECTURE.md
+!/docs/FEATURES.md
+!/docs/TEST_RESULTS.md
+!/docs/CONTROLS.md
+!/media/
+/media/*
+!/media/README.md
+!/media/screenshots/
+!/media/videos/
+/media/screenshots/*
+!/media/screenshots/.gitkeep
+!/media/screenshots/*.png
+!/media/screenshots/*.jpg
+!/media/screenshots/*.jpeg
+!/media/screenshots/*.webp
+/media/videos/*
+!/media/videos/.gitkeep
+# Videos are linked from the README by default, not tracked as binary files.
+# A .gitignore is not a security boundary: inspect all staged files before pushing.
