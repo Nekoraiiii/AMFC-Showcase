@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/9622e317-c653-4d5a-bdc9-b66c57846744
 
 Demonstrates sensitivity sliders, input rebinding, aim and movement preferences, controller settings and accessibility options. Focuses on scripting the client-provided UI and connecting controls to gameplay systems.
 
-<!-- VIDEO 03: Paste video URL here. -->
+https://github.com/user-attachments/assets/ef3f1de1-bfb8-4b1f-ae25-1b19ef5341a1
 
 ### 04 — Recoil & gunplay testing
 
